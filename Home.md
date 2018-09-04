@@ -29,8 +29,9 @@ Definition du nombre de part :
 
 
 Pour connaître le taux on divise le RI par le nombre de part pour obtenir le quotient fiscal, auquel on applique un taux selon le barème progressif suivant : 
+
 | Si RI/nombre de parts est entre | taux |
-|---------------------------------|------|
+| ------------------------------- | ---- |
 | 1000 et 2 200 000  		  |  2%  |
 | 2 200 001 et 3 600 000 	  | 10%  |
 | 3 600 001 et 5 200 000 	  | 15%  |
@@ -42,4 +43,3 @@ Pour connaître le taux on divise le RI par le nombre de part pour obtenir le qu
 | 30 000 001 et 40 000 000	  | 34%  |
 | 40 000 001 et 50 000 000	  | 35%  |
 | 50 000 001 et + 		  | 36%  |
-|---------------------------------|------|
