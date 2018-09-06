@@ -5,7 +5,7 @@
 
 ### Impots sur le revenu (Traitements, salaires, pensions, rentes viagères et contributions annexes)
 
-#### EXONERATIONS (art. 116) : il y en a plusieurs, assez spécifiques, la plus notable, étant donné nos données est peut-être celle sur les allocations familiales. 
+EXONERATIONS (art. 116) : il y en a plusieurs, assez spécifiques, la plus notable, étant donné nos données est peut-être celle sur les allocations familiales. 
 
 REVENU IMPOSABLE (RI) = 80% du total des revenus (art. 119)
 
@@ -44,5 +44,21 @@ Pour connaître le taux on divise le RI par le nombre de parts pour obtenir le q
 | 40 000 001 et 50 000 000	  | 35%  |
 | 50 000 001 et + 		  | 36%  |
 
-### Impots sur le revenu (Traitements, salaires, pensions, rentes viagères et contributions annexes)
+### Taxe sur la valeur Ajoutée 
+
+EXONERATION (art 355) : transports routiers, ferroviers, fluviaux, maritimes, aériens, et lagunaires de voyageurs et de marchandise (point 8), les ventes ou fournitures de produits alimentaires _**naturels**_ destinés à la consommation en Côte d'Ivoire y compris le poisson simplement congelé (point 9), les opération de vente, commission courtage et façon portant sur le pain, les farines de céréales quelconques et les céréales destinées à la fabrications de ces farines (point 10)
+
+TAUX (art 359) : 
+* général : 18% 
+* lait : 9%
+* pâtes alimentaires à base de semoule de blé dur : 100%
+
+### TAXES DIVERSES
+
+TAXE SPECIALE SUR LE TABAC POUR LE DEVELOPPEMENT DU SPORT : 5% du prix de vente (en plus de la TVA) 
+       
+
+
+
+
 
