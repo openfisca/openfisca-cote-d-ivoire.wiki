@@ -5,7 +5,7 @@
 
 ### Impots sur le revenu (Traitements, salaires, pensions, rentes viagères et contributions annexes)
 
-EXONERATIONS (art. 116) : il y en a plusieurs, assez spécifiques, la plus notable, étant donné nos données est peut-être celle sur les allocations familiales. 
+#### EXONERATIONS (art. 116) : il y en a plusieurs, assez spécifiques, la plus notable, étant donné nos données est peut-être celle sur les allocations familiales. 
 
 REVENU IMPOSABLE (RI) = 80% du total des revenus (art. 119)
 
@@ -43,3 +43,6 @@ Pour connaître le taux on divise le RI par le nombre de parts pour obtenir le q
 | 30 000 001 et 40 000 000	  | 34%  |
 | 40 000 001 et 50 000 000	  | 35%  |
 | 50 000 001 et + 		  | 36%  |
+
+### Impots sur le revenu (Traitements, salaires, pensions, rentes viagères et contributions annexes)
+
