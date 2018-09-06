@@ -19,7 +19,7 @@ MODE DE PERCEPTION : retenue à la source. Si l'entreprise est étrangère : dé
 
 CALCUL de l'impôt sur le revenu : 
 
-Definition du nombre de part : 
+Definition du nombre de parts : 
  - célibataire/divorcé/veuf, sans enfant = 1
  - Marié, sans enfant = célibataire/divorcé, 1 enfant = 2
  - Marié/veuf, 1 enfant = célibataire/divorcé, 2 enfants = 2,5
