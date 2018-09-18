@@ -61,8 +61,7 @@ TAXE SPECIALE SUR LE TABAC POUR LE DEVELOPPEMENT DU SPORT : 5% du prix de vente 
 
 LA TAXE D'HABITATION : on sait qui est propriétaire, mais pas qui paie des impôts dessus. 
 
+LES DROITS DE DOUANES : il n'y a pas d'informations qui permette de savoir si les biens ont été importé ou pas sauf pour ces biens dont on sait qu'ils n'ont pas pu être produit en Côte d'Ivoire (ex : ordinateurs), mais dans ce cas nous n'avons pas d'élément qui nous garantisse que le droit de douane a bien été payé. 
+
  
-
-
-
 
