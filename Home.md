@@ -46,7 +46,7 @@ Pour connaître le taux on divise le RI par le nombre de parts pour obtenir le q
 
 ### Taxe sur la valeur Ajoutée 
 
-EXONERATION (art 355) : transports routiers, ferroviers, fluviaux, maritimes, aériens, et lagunaires de voyageurs et de marchandise (point 8), les ventes ou fournitures de produits alimentaires _**naturels**_ destinés à la consommation en Côte d'Ivoire y compris le poisson simplement congelé (point 9), les opération de vente, commission courtage et façon portant sur le pain, les farines de céréales quelconques et les céréales destinées à la fabrications de ces farines (point 10)
+EXONERATION (art 355) : transports routiers, ferroviers, fluviaux, maritimes, aériens, et lagunaires de voyageurs et de marchandise (point 8), les ventes ou fournitures de produits alimentaires _**naturels**_ destinés à la consommation en Côte d'Ivoire y compris le poisson simplement congelé (point 9), les opération de vente, commission courtage et façon portant sur le pain, les farines de céréales quelconques et les céréales destinées à la fabrications de ces farines (point 10); les honoraires du membre médical ainsi que les soins présentant un caractère médical (point 15); l'activité d'enseignement (point 16 -- mais pas ce qui s'y rapporte type équipement scolaires, demi-pension etc ...); les engrais, intrants semences et insecticides (point 29-33); la tranche sociale de livraison d'eau et d'électricité facturées aux ménages)
 
 TAUX (art 359) : 
 * général : 18% 
@@ -57,7 +57,11 @@ TAUX (art 359) :
 
 TAXE SPECIALE SUR LE TABAC POUR LE DEVELOPPEMENT DU SPORT : 5% du prix de vente (en plus de la TVA) 
        
+### QUELQUES TAXES IMPORTANTES SANS CORRELAT DIRECT DANS LES DONNEES 
 
+LA TAXE D'HABITATION : on sait qui est propriétaire, mais pas qui paie des impôts dessus. 
+
+ 
 
 
 
