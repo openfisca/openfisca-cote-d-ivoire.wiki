@@ -67,7 +67,9 @@ TAXE SPECIALE SUR LE TABAC POUR LE DEVELOPPEMENT DU SPORT : 5% du prix de vente 
        
 ### QUELQUES TAXES IMPORTANTES SANS CORRELAT DIRECT DANS LES DONNEES 
 
-LA TAXE SUR LES REVENUS FONCIERS : on sait qui est propriétaire, mais pas qui paie des impôts dessus. 
+LA TAXE SUR LES REVENUS FONCIERS : on connait la valeur des revenus fonciers (revenus locatifs)
+
+LA TAXE SUR LA PROPRIÉTÉ FONCIÈRE : on sait qui est propriétaire, mais pas qui paie des impôts dessus. 
 
 LA TAXE D'HABITATION : due par les personnes physiques ou morales occupant les immeubles d'habitation en qualité de propriétaire ou de locataire.
 Montant forfaitaire : 20 000 FCFA / an 
