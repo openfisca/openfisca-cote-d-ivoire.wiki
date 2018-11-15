@@ -53,6 +53,14 @@ TAUX (art 359) :
 * lait : 9%
 * pâtes alimentaires à base de semoule de blé dur : 100%
 
+
+BENEFICES INDUSTRIELS ET COMMERCIAL
+
+Impôt synthétique : pour personnes physiques ou morales dont CA est entre 5 M et 50 M FCFA.
+
+
+
+
 ### TAXES DIVERSES
 
 TAXE SPECIALE SUR LE TABAC POUR LE DEVELOPPEMENT DU SPORT : 5% du prix de vente (en plus de la TVA) 
