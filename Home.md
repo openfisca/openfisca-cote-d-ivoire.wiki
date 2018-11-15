@@ -59,7 +59,10 @@ TAXE SPECIALE SUR LE TABAC POUR LE DEVELOPPEMENT DU SPORT : 5% du prix de vente 
        
 ### QUELQUES TAXES IMPORTANTES SANS CORRELAT DIRECT DANS LES DONNEES 
 
-LA TAXE D'HABITATION : on sait qui est propriétaire, mais pas qui paie des impôts dessus. 
+LA TAXE SUR LES REVENUS FONCIERS : on sait qui est propriétaire, mais pas qui paie des impôts dessus. 
+
+LA TAXE D'HABITATION : due par les personnes physiques ou morales occupant les immeubles d'habitation en qualité de propriétaire ou de locataire.
+Montant forfaitaire : 20 000 FCFA / an 
 
 LES DROITS DE DOUANES : il n'y a pas d'informations qui permette de savoir si les biens ont été importé ou pas sauf pour ces biens dont on sait qu'ils n'ont pas pu être produit en Côte d'Ivoire (ex : ordinateurs), mais dans ce cas nous n'avons pas d'élément qui nous garantisse que le droit de douane a bien été payé. 
 
