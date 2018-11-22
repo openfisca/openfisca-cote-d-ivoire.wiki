@@ -72,19 +72,30 @@ EXONERATION (art 355) : transports routiers, ferroviers, fluviaux, maritimes, a�
 
 TAUX (art 359) : 
 * général : 18% 
-* lait : 9%
-* pâtes alimentaires à base de semoule de blé dur : 100%
+* taux réduit : 9% pour lait, pâtes alimentaires à base de semoule de blé dur, produits pétrolier, matériels de production énergie solaire
 
 ## Droits d'Assises
 ### Taxe spécifique unique sur les produits pétroliers
 sur importations et ventes de PP.
+cf. image pour le montant par litre de PP
 
+### Boissons
+champagne, vins mousseux et autres à moins de 35° : 40% ; vins ordinaires : 35% ; bières : 17%; autres à plus de 35° : 45%
+boissons non alcoolisées (sauf eau) : 14%
 
+### Tabacs
+36% du prix de vente
 
+## Droits de Douanes (TEC UEMOA)
+* Biens sociaux essentiels : 0%
+* Biens de première nécessité, matières premières de base, biens d'équipement, intrants spécifiques : 5%
+* Intrants et produits intermédiaires : 10%
+* Biens de conso finale et autres : 20%
+Pas d'informations dans l'enquête qui permette de savoir si les biens ont été importé ou pas sauf pour ces biens dont on sait qu'ils n'ont pas pu être produit en Côte d'Ivoire (ex : ordinateurs). 
 
 ### TAXES DIVERSES
 
-TAXE SPECIALE SUR LE TABAC POUR LE DEVELOPPEMENT DU SPORT : 5% du prix de vente (en plus de la TVA) 
+TAXE SPECIALE SUR LE TABAC POUR LE DÉVELOPPEMENT DU SPORT : 5% du prix de vente (en plus de la TVA) 
        
 ### QUELQUES TAXES IMPORTANTES SANS CORRELAT DIRECT DANS LES DONNEES 
 
@@ -95,7 +106,7 @@ LA TAXE SUR LA PROPRIÉTÉ FONCIÈRE : on sait qui est propriétaire, mais pas q
 LA TAXE D'HABITATION : due par les personnes physiques ou morales occupant les immeubles d'habitation en qualité de propriétaire ou de locataire.
 Montant forfaitaire : 20 000 FCFA / an 
 
-LES DROITS DE DOUANES : il n'y a pas d'informations qui permette de savoir si les biens ont été importé ou pas sauf pour ces biens dont on sait qu'ils n'ont pas pu être produit en Côte d'Ivoire (ex : ordinateurs), mais dans ce cas nous n'avons pas d'élément qui nous garantisse que le droit de douane a bien été payé. 
+
 
  
 
