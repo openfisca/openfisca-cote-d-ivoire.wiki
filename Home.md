@@ -111,10 +111,6 @@ Pas d'informations dans l'enquête qui permette de savoir si les biens ont été
 ### TAXES DIVERSES
 
 TAXE SPECIALE SUR LE TABAC POUR LE DÉVELOPPEMENT DU SPORT : 5% du prix de vente (en plus de la TVA) 
-       
-### QUELQUES TAXES IMPORTANTES SANS CORRELAT DIRECT DANS LES DONNEES 
-
-
 
 
 
