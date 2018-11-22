@@ -3,7 +3,7 @@
 # Description du système socio-fiscal ivoirien
 
 # Impôts Directs
-## Impots sur le revenu (Traitements, salaires, pensions, rentes viagères et contributions annexes)
+## Impôts sur le revenu (Traitements, salaires, pensions, rentes viagères et contributions annexes)
 
 EXONERATIONS (art. 116) : il y en a plusieurs, assez spécifiques, la plus notable, étant donné nos données est peut-être celle sur les allocations familiales. 
 
@@ -65,6 +65,21 @@ Le montant est le suivant :
 | etc                   	  | ...  |
 | 48 M à 50M     		  | 3 920 000  |
 
+## Impôt sur le revenu foncier : 
+on connait la valeur des revenus fonciers (revenus locatifs)
+TAUX : 3% de la valeur locative
+Valeur locative = loyers perçus ou, si proprio occupe le lieu, loyers qu'il pourrait en tirer s'il le louait
+
+## Impôt sur le patrimoine foncier : 
+on sait qui est propriétaire, mais pas qui paie des impôts dessus. 
+TAUX : 9% de la valeur locative
+taux réduit à 3% dans certains cas
+
+## Taxe d'Habitation : 
+due par les personnes physiques ou morales occupant les immeubles d'habitation en qualité de propriétaire ou de locataire.
+Montant forfaitaire : 20 000 FCFA / an 
+
+
 # Impôts Indirects
 ## Taxe sur la valeur Ajoutée 
 
@@ -99,12 +114,10 @@ TAXE SPECIALE SUR LE TABAC POUR LE DÉVELOPPEMENT DU SPORT : 5% du prix de vente
        
 ### QUELQUES TAXES IMPORTANTES SANS CORRELAT DIRECT DANS LES DONNEES 
 
-LA TAXE SUR LES REVENUS FONCIERS : on connait la valeur des revenus fonciers (revenus locatifs)
 
-LA TAXE SUR LA PROPRIÉTÉ FONCIÈRE : on sait qui est propriétaire, mais pas qui paie des impôts dessus. 
 
-LA TAXE D'HABITATION : due par les personnes physiques ou morales occupant les immeubles d'habitation en qualité de propriétaire ou de locataire.
-Montant forfaitaire : 20 000 FCFA / an 
+
+
 
 
 
