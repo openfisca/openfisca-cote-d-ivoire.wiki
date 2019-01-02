@@ -100,10 +100,13 @@ _Element de calcul_ : appliquer le taux à la somme des dépenses effectués pou
 ## Droits d'Assises
 ### Taxe spécifique unique sur les produits pétroliers
 sur importations et ventes de PP.
+
 cf. image pour le montant par litre de PP
 
 ### Boissons
+
 champagne, vins mousseux et autres à moins de 35° : 40% ; vins ordinaires : 35% ; bières : 17%; autres à plus de 35° : 45%
+
 boissons non alcoolisées (sauf eau) : 14%
 
 ### Tabacs
@@ -128,22 +131,31 @@ DROITS D'ENREGISTREMENT SUR LE CACAO : quelle proportions des revenus générés
 # Transferts et subventions
 
 ## Transferts 
+
 _Variables_ : `inc_grant`
+
 _Element de calcul_ : il y a très peu d'info la dessus dans l'enquête, et le peu de questions qui existent ont reçu très peu de réponses informatives. 
 
 ## subventions 
+
 A VERIFIER
+
 _Variables_ :
+
 _Element de calcul_ :
 
 # Services de santé et d'éducation 
 
 ## Santé 
+
 _Variables_ : `nbr_consultation_ets_public`, `budget_sante`
+
 _Element de calcul_ : Diviser le budget total de la santé par la somme pondérée de consultation en 2015 et allouer ce coût unitaire pour chaque consultation dans un établissement publique.  Toutes les consultations ne se valent pas, certains centres sont mieux dotés que d'autres probablement : essaie-t-on de prendre en compte ces différences ? 
 
 ## Education 
+
 _Variables_ : `scolarise_ets_public`, `budget_sante`
+
 _Element de calcul_ : Diviser le budget total de l'éducation par la somme pondérée d'enfant scolarisés en 2015 et allouer ce coût unitaire pour chaque enfant scolarisé dans un établissement publique. Comme pour la santé il peut y avoir des différences de dotations importantes.
 
 
