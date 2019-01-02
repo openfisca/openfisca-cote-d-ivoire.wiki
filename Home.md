@@ -117,10 +117,25 @@ boissons non alcoolisées (sauf eau) : 14%
 
 _Element de calcul_ : Il n'y a pas d'informations dans l'enquête qui permette de savoir si les biens ont été importés ou pas sauf pour ces biens dont on sait qu'ils n'ont pas pu être produit en Côte d'Ivoire (ex : ordinateurs). Quelle hypothèse d'incidence ? 
 
-### TAXES DIVERSES
+# Ces autres impôts que l'on prend en compte
 
 TAXE SPECIALE SUR LE TABAC POUR LE DÉVELOPPEMENT DU SPORT : 5% du prix de vente (en plus de la TVA) 
-DROITS D'ENREGISTREMENT SUR LE CACAO : génère des revenus substantiels pour l'Etat, les considère-t-on?
+
+# Ces autres impôts que l'on ne prend pas en compte
+
+DROITS D'ENREGISTREMENT SUR LE CACAO : quelle proportions des revenus générés par l'état représentent-ils ? 
+
+# Transferts et subventions
+
+## Transferts 
+
+## subventions 
+
+# Services de santé et d'éducation 
+
+## Santé 
+
+## Education 
 
 
 
