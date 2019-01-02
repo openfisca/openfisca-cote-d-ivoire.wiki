@@ -44,8 +44,8 @@ Pour connaître le taux on divise le RI par le nombre de parts pour obtenir le q
 | 40 000 001 et 50 000 000	  | 35%  |
 | 50 000 001 et + 		  | 36%  |
 
-## Impôt sur les Bénéfices Industriels et Commerciaux : 
-### Impôt Synthétique 
+# Impôt sur les Bénéfices Industriels et Commerciaux : 
+## Impôt Synthétique 
 L'impôt synthétique se substitue à la patente, à l'impôt sur les bénéfices et à la TVA.
 
 Pour les personnes physiques ou morales dont le 5 Millions FCFA < CA annuel < 50 Millions FCFA.
