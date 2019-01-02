@@ -44,26 +44,26 @@ Pour connaître le taux on divise le RI par le nombre de parts pour obtenir le q
 | 40 000 001 et 50 000 000	  | 35%  |
 | 50 000 001 et + 		  | 36%  |
 
-# Impôt sur les Bénéfices Industriels et Commerciaux : 
-## Impôt Synthétique 
+## Impôt sur les Bénéfices Industriels et Commerciaux : 
+
 L'impôt synthétique se substitue à la patente, à l'impôt sur les bénéfices et à la TVA.
 
 Pour les personnes physiques ou morales dont le 5 Millions FCFA < CA annuel < 50 Millions FCFA.
 
 Le montant est le suivant : 
 | CA annuel                       | Montant impôt |
-| ------------------------------- | ----    |
-| jusqu'à 5 M    		  |  0      |
-| 5 M à 6 M             	  | 491 400  |
-| 6 M à 7 M 	                  | 573 300 |
-| 7 M à 8 M               	  | 655 200  |
-| 8 M à 9 M             	  | 737 100  |
-| 9 M à 10 M            	  | 819 000  |
-| 10 M à 11 M           	  | 900 000  |
-| 11 M à 12 M            	  | 982 000  |
-| 12 M à 13 M           	  | 1 064 000  |
-| etc                   	  | ...  |
-| 48 M à 50M     		  | 3 920 000  |
+| ------------------------------- | ----          |
+| jusqu'à 5 M    		  |  0            |
+| 5 M à 6 M             	  | 491 400       |
+| 6 M à 7 M 	                  | 573 300       |
+| 7 M à 8 M               	  | 655 200       |
+| 8 M à 9 M             	  | 737 100       |
+| 9 M à 10 M            	  | 819 000       |
+| 10 M à 11 M           	  | 900 000       |
+| 11 M à 12 M            	  | 982 000       |
+| 12 M à 13 M           	  | 1 064 000     |
+| etc                   	  | ...           |
+| 48 M à 50M     		  | 3 920 000     |
 
 ## Impôt sur le revenu foncier : 
 on connait la valeur des revenus fonciers (revenus locatifs)
