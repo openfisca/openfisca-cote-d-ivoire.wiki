@@ -51,6 +51,7 @@ L'impôt synthétique se substitue à la patente, à l'impôt sur les bénéfice
 Pour les personnes physiques ou morales dont le 5 Millions FCFA < CA annuel < 50 Millions FCFA.
 
 Le montant est le suivant : 
+
 | CA annuel                       | Montant impôt |
 | ------------------------------- | ----          |
 | jusqu'à 5 M    		  |  0            |
