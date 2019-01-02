@@ -1,4 +1,4 @@
-
+``
 # openfisca-cote-d-ivoire wiki
 # Description du système socio-fiscal ivoirien
 
@@ -46,7 +46,9 @@ Pour connaître le taux on divise le RI par le nombre de parts pour obtenir le q
 
 ## Impôt sur les Bénéfices Industriels et Commerciaux : 
 
-L'impôt synthétique se substitue à la patente, à l'impôt sur les bénéfices et à la TVA.
+Le BIC correspond au `corporate_income_tax` de CEQ. Il s'applique aux personnes morales que sont les entreprises. Nous pouvons le prendre en compte, mais cela soulève de nombreux points méthodologiques difficiles (voir repos CEQ). 
+
+Il existe par contre un impôt synthétique qui se substitue à la patente, à l'impôt sur les bénéfices et à la TVA.
 
 Pour les personnes physiques ou morales dont le 5 Millions FCFA < CA annuel < 50 Millions FCFA.
 
@@ -65,6 +67,10 @@ Le montant est le suivant :
 | 12 M à 13 M           	  | 1 064 000     |
 | etc                   	  | ...           |
 | 48 M à 50M     		  | 3 920 000     |
+
+_Variable d'input_ : `Y_inc_act1`, `independant`, `formel` (ou `Y_inc_act1_formel` et `independant`)
+
+_Element de calcul_ : nous n'avons pas le chiffre d'affaire dans l'enquête, seulement les revenus d'activités principales et secondaires. Impossible de savoir, pour l'activité secondaire, si des impôts sont prélevés ou non. Comment, à partir de cette information, revenir au CA pour comprendre combien d'impôts ont été payés ?  
 
 ## Impôt sur le revenu foncier : 
 on connait la valeur des revenus fonciers (revenus locatifs)
