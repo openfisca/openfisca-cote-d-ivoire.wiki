@@ -68,23 +68,27 @@ Le montant est le suivant :
 | etc                   	  | ...           |
 | 48 M à 50M     		  | 3 920 000     |
 
-_Variable d'input_ : `Y_inc_act1`, `independant`, `formel` (ou `Y_inc_act1_formel` et `independant`)
+_Variable d'input_ : `inc_act1`, `independant`, `formel` (ou `Y_inc_act1_formel` et `independant`)
 
 _Element de calcul_ : nous n'avons pas le chiffre d'affaire dans l'enquête, seulement les revenus d'activités principales et secondaires. Impossible de savoir, pour l'activité secondaire, si des impôts sont prélevés ou non. Comment, à partir de cette information, revenir au CA pour comprendre combien d'impôts ont été payés ?  
 
 ## Impôt sur le revenu foncier : 
-on connait la valeur des revenus fonciers (revenus locatifs)
-TAUX : 3% de la valeur locative
-Valeur locative = loyers perçus ou, si proprio occupe le lieu, loyers qu'il pourrait en tirer s'il le louait
+
+TAUX : 3% de la valeur locative (valeur locative = loyers perçus ou, si proprio occupe le lieu, loyers qu'il pourrait en tirer s'il le louait) 
+
+_Variable d'input_ : `inc_rent`,`imputed_rent`, `proprietaire`
+
+_Element de calcul_ : applique le taux de 3% à ce qui à `inc_rent`,`imputed_rent` à la somme des revenus locatifs individuels (souvent ceux qui ont un `inc_rent` positifs, ont aussi un `imputed_rent` positif). Plusieurs personnes peuvent se partager la propriété du logement principal, dans ce cas il faudra diviser l'`imputed_rent` entre les propriétaires (idéalement il faudrait la diviser entre les personnes qui aurait payé le loyer, si l'un au moins des membres n'était pas propriétaire). Le plus gros problème ici vient du fait que l'on ne sait pas lesquels des propriétaires paient effectivement l'impôt sur le loyer. 
 
 ## Impôt sur le patrimoine foncier : 
-on sait qui est propriétaire, mais pas qui paie des impôts dessus. 
 TAUX : 9% de la valeur locative
 taux réduit à 3% dans certains cas
+_Element de calcul_ :qui paie l'impôt ?
 
 ## Taxe d'Habitation : 
-due par les personnes physiques ou morales occupant les immeubles d'habitation en qualité de propriétaire ou de locataire.
-Montant forfaitaire : 20 000 FCFA / an 
+Due par les personnes physiques ou morales occupant les immeubles d'habitation en qualité de propriétaire ou de locataire.
+Montant forfaitaire : 20 000 FCFA/an 
+_Element de calcul_ :qui paie l'impôt ?
 
 
 # Impôts Indirects
