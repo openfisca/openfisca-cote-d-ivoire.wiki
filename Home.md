@@ -46,9 +46,7 @@ Pour connaître le taux on divise le RI par le nombre de parts pour obtenir le q
 
 Le BIC correspond au `corporate_income_tax` de CEQ. Il s'applique aux personnes morales que sont les entreprises. Nous pouvons le prendre en compte, mais cela soulève de nombreux points méthodologiques difficiles (voir repos CEQ). 
 
-Il existe par contre un impôt synthétique qui se substitue à la patente, à l'impôt sur les bénéfices et à la TVA.
-
-Pour les personnes physiques ou morales dont le 5 Millions FCFA < CA annuel < 50 Millions FCFA.
+Il existe par contre un impôt synthétique qui se substitue à la patente, à l'impôt sur les bénéfices et à la TVA, pour les personnes physiques indépendantes dont le 5 Millions FCFA < CA annuel < 50 Millions FCFA. (VERIFIER : et pour les personnes physiques indépendantes dont le CA est supérieur que se passe-t-il ?)
 
 Le montant est le suivant : 
 
@@ -88,15 +86,16 @@ Due par les personnes physiques ou morales occupant les immeubles d'habitation e
 Montant forfaitaire : 20 000 FCFA/an 
 _Element de calcul_ :qui paie l'impôt ?
 
-
 # Impôts Indirects
 ## Taxe sur la valeur Ajoutée 
 
-EXONERATION (art 355) : transports routiers, ferroviers, fluviaux, maritimes, aériens, et lagunaires de voyageurs et de marchandise (point 8), les ventes ou fournitures de produits alimentaires _**naturels**_ destinés à la consommation en Côte d'Ivoire y compris le poisson simplement congelé (point 9), les opération de vente, commission courtage et façon portant sur le pain, les farines de céréales quelconques et les céréales destinées à la fabrications de ces farines (point 10); les honoraires du membre médical ainsi que les soins présentant un caractère médical (point 15); l'activité d'enseignement (point 16 -- mais pas ce qui s'y rapporte type équipement scolaires, demi-pension etc ...); les engrais, intrants semences et insecticides (point 29-33); la tranche sociale de livraison d'eau et d'électricité facturées aux ménages)
+EXONERATION (art 355) : transports routiers, ferroviers, fluviaux, maritimes, aériens, et lagunaires de voyageurs et de marchandise (point 8), les ventes ou fournitures de produits alimentaires _**naturels**_ destinés à la consommation en Côte d'Ivoire y compris le poisson simplement congelé (point 9), les opérations de vente, commission courtage et façon portant sur le pain, les farines de céréales quelconques et les céréales destinées à la fabrications de ces farines (point 10); les honoraires du membre médical ainsi que les soins présentant un caractère médical (point 15); l'activité d'enseignement (point 16 -- mais pas ce qui s'y rapporte type équipement scolaires, demi-pension etc ...); les engrais, intrants semences et insecticides (point 29-33); la tranche sociale de livraison d'eau et d'électricité facturées aux ménages)
 
 TAUX (art 359) : 
 * général : 18% 
 * taux réduit : 9% pour lait, pâtes alimentaires à base de semoule de blé dur, produits pétrolier, matériels de production énergie solaire
+
+_Element de calcul_ : appliquer le taux à la somme des dépenses effectués pour ces produits.  
 
 ## Droits d'Assises
 ### Taxe spécifique unique sur les produits pétroliers
@@ -115,7 +114,8 @@ boissons non alcoolisées (sauf eau) : 14%
 * Biens de première nécessité, matières premières de base, biens d'équipement, intrants spécifiques : 5%
 * Intrants et produits intermédiaires : 10%
 * Biens de conso finale et autres : 20%
-Pas d'informations dans l'enquête qui permette de savoir si les biens ont été importé ou pas sauf pour ces biens dont on sait qu'ils n'ont pas pu être produit en Côte d'Ivoire (ex : ordinateurs). 
+
+_Element de calcul_ : Il n'y a pas d'informations dans l'enquête qui permette de savoir si les biens ont été importés ou pas sauf pour ces biens dont on sait qu'ils n'ont pas pu être produit en Côte d'Ivoire (ex : ordinateurs). Quelle hypothèse d'incidence ? 
 
 ### TAXES DIVERSES
 
