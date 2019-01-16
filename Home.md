@@ -72,7 +72,7 @@ _Element de calcul_ : nous n'avons pas le chiffre d'affaire dans l'enquête, seu
 
 TAUX : 3% de la valeur locative (valeur locative = loyers perçus ou, si proprio occupe le lieu, loyers qu'il pourrait en tirer s'il le louait) 
 
-_Variable d'input_ : `inc_rent`,`imputed_rent`, `proprietaire`
+_Variable d'input_ : `inc_rent`,`imputed_rent`, `proprietaire` (+ une dummy estimée disant si l'impôt est payé ?)
 
 _Element de calcul_ : applique le taux de 3% à ce qui à `inc_rent`,`imputed_rent` à la somme des revenus locatifs individuels (souvent ceux qui ont un `inc_rent` positifs, ont aussi un `imputed_rent` positif). Plusieurs personnes peuvent se partager la propriété du logement principal, dans ce cas il faudra diviser l'`imputed_rent` entre les propriétaires (idéalement il faudrait la diviser entre les personnes qui aurait payé le loyer, si l'un au moins des membres n'était pas propriétaire). Le plus gros problème ici vient du fait que l'on ne sait pas lesquels des propriétaires paient effectivement l'impôt sur le loyer. 
 
