@@ -42,6 +42,8 @@ Pour connaître le taux on divise le RI par le nombre de parts pour obtenir le q
 | 40 000 001 et 50 000 000	  | 35%  |
 | 50 000 001 et + 		  | 36%  |
 
+_Elément de calcul_ : dans l'enquête on ne sait pas 1) combien d'enfants à charges sont déclarés, 2) combien d'enfants à charges ont les autres adultes du ménages. J'opterais pour une solution qui assigne à la personne de référence du ménage seulement ses enfant propres. 
+
 ## Impôt sur les Bénéfices Industriels et Commerciaux : 
 
 Le BIC correspond au `corporate_income_tax` de CEQ. Il s'applique aux personnes morales que sont les entreprises. Nous pouvons le prendre en compte, mais cela soulève de nombreux points méthodologiques difficiles (voir repos CEQ). 
