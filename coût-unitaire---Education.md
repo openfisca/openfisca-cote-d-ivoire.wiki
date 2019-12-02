@@ -11,3 +11,5 @@ Table : Unit cost estimate of education public service in Cote d’Ivoire
 | Alpha. And non-formal education 	| 4.8 	| _ 	| 8 006 	| _ 	| 598 932 	|
 | Tertiary 	| 171.1 	| 84 001 	| 88 997 	| 2 037 413 	| 1 923 039 	|
 | Total 	| 909.4 	| 3 789 476 	| 3 973 909 	| 239 972 	| 228 835 	|
+
+Source: UNESCO, comptes nationaux de l'education
