@@ -25,6 +25,7 @@ Definition du nombre de parts :
  -  Marié/veuf, 3 enfants = célibataire/divorcé, 4 enfants = 3,5
  - etc ... jusqu'à 5 max. 
 
+Un enfant est considéré comme étant à charge si et seulement si il est mineur (moins de 18), ou a moins de 27 et continue d'étudier. 
 
 Pour connaître le taux on divise le RI par le nombre de parts pour obtenir le quotient fiscal, auquel on applique un taux selon le barème progressif suivant : 
 
