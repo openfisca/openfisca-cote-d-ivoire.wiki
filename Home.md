@@ -58,10 +58,10 @@ Pour l'imposition - prélevée à la source - des salaires, il faut utiliser ce 
 | 4 670 000 et 10 106 000	  | 45/145 |
 | 10 106 000	                  | 60/160 |
 
-A cet impôt prélevé à la source il faut aussi ajouter 
+Et ajouter - à l'impôt prélevé à la source : 
 
-1) la contribution nationale (CN) = 1.5 % du Brut
-2) l'impôt sur les salaire (IS - oui, l'appellation prête à confusion) = 1.5 % du Brut
+1) la contribution nationale (CN) = 1.5 % de RI
+2) l'impôt sur les salaire (IS - oui, l'appellation prête à confusion) = 1.5 % de RI
 
 _Elément de calcul_ : dans l'enquête on ne sait pas 1) combien d'enfants à charges sont déclarés, 2) combien d'enfants à charges ont les autres adultes du ménages. J'opterais pour une solution qui assigne à la personne de référence du ménage seulement ses enfant propres. 
 
