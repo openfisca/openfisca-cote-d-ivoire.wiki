@@ -5,7 +5,7 @@
 
 EXONERATIONS (art. 116) : il y en a plusieurs, assez spécifiques, la plus notable, étant donné nos données est peut-être celle sur les allocations familiales. 
 
-REVENU IMPOSABLE (RI) = 80% du total des revenus (art. 119)
+REVENU IMPOSABLE (RI) = 80% du total des revenus (art. 119) 
 
 Abattements supplémentaires (art. 119) : 
  - 60 000 fcfa par mois sur le montant net imposable pour les agriculteurs autres que ceux mentionnés dans l'art. 148 (la liste est longue dans l'article 148) (art. )
@@ -42,6 +42,26 @@ Pour connaître le taux on divise le RI par le nombre de parts pour obtenir le q
 | 30 000 001 et 40 000 000	  | 34%  |
 | 40 000 001 et 50 000 000	  | 35%  |
 | 50 000 001 et + 		  | 36%  |
+
+Etrangement ce barème s'applique à la somme de tous les revenus SAUF les salaires : 
+
+Pour l'imposition - prélevée à la source - des salaires, il faut utiliser ce barème : 
+
+| RI/nombre de parts est entre    | taux   |
+| ------------------------------- | ----   |
+| 0 et 300 000  		  |  0     |
+| 300 000  et 547 000 	          | 10/110 |
+| 548 000 et 979 000 	          | 15/115 |
+| 980 000 et 1 519 000	          | 20/120 |
+| 1 520 000 et 2 644 000	  | 25/125 |
+| 2 645 000 et 4 669 000	  | 35/135 |
+| 4 670 000 et 10 106 000	  | 45/145 |
+| 10 106 000	                  | 60/160 |
+
+A cet impôt prélevé à la source il faut aussi ajouter 
+
+1) la contribution nationale (CN) = 1.5 % du Brut
+2) l'impôt sur les salaire (IS - oui, l'appellation prête à confusion) = 1.5 % du Brut
 
 _Elément de calcul_ : dans l'enquête on ne sait pas 1) combien d'enfants à charges sont déclarés, 2) combien d'enfants à charges ont les autres adultes du ménages. J'opterais pour une solution qui assigne à la personne de référence du ménage seulement ses enfant propres. 
 
